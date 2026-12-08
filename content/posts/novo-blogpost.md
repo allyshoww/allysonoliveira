@@ -1,6 +1,6 @@
 +++  
 title = "Meus posts no blog da firma: edição 2026"  
-date = 2026-12-08T17:00:00Z  
+date = 2026-12-08T17:00:00Z
 author = "Allyson Oliveira"  
 tags = \["AWS", "setor público", "justiça", "migração", "modernização", "eproc", "SAPIENS", "Liferay"\]  
 description = "Três posts que publiquei no blog da AWS Brasil em 2026, todos sobre sistemas da Justiça rodando na nuvem."  
